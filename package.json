@@ -1,0 +1,7 @@
+{
+  "name": "DANIYYL-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "npx serve out" },
+  "dependencies": { "next": "^15.0.0", "react": "^19.0.0", "react-dom": "^19.0.0", "gsap": "^3.12.5" }
+}
