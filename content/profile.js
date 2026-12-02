@@ -30,8 +30,8 @@ export const contact = {
   email: "Daniyalx64@gmail.com",
   links: [
     { label: { fa: "لینکدین", en: "LinkedIn" }, url: "" },
-    { label: { fa: "تلگرام", en: "Telegram" }, url: "t.me/oODANIYELOo" },
-    { label: { fa: "گیت‌هاب", en: "GitHub" }, url: "github.com/DANIYYL" },
+    { label: { fa: "تلگرام", en: "Telegram" }, url: "http://t.me/oODANIYELOo" },
+    { label: { fa: "گیت‌هاب", en: "GitHub" }, url: "http://github.com/DANIYYL" },
   ],
 };
 
